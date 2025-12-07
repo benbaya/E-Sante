@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Accueil - E_Santé";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Bienvenue sur E_Santé</h1>
+    <p>Application de gestion des patients, pharmaciens et ordonnances.</p>
+    <p>
+        <a asp-controller="Patients" asp-action="Index" class="btn btn-primary">
+            Voir la liste des patients
+        </a>
+        <a asp-controller="Pharmacien" asp-action="Index" class="btn btn-secondary">
+            Voir la liste des pharmaciens
+        </a>
+    </p>
+</div>
+
